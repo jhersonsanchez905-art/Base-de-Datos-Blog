@@ -1,0 +1,14 @@
+# Variables de entorno con contraseñas
+.env
+.env.local
+.env.production
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Carpetas de dependencias (si tienes Node.js)
+node_modules/ 
